@@ -1,72 +1,72 @@
-# Lyrics Generator – Windows-Installer
+# Lyrics Generator – Windows Installer
 
-Mit diesem Installer kann **Lyrics Generator** unter Windows installiert werden.
-Endnutzer benötigen keine Python-Installation.
+This installer installs **Lyrics Generator** on Windows. End users do not need a
+Python installation.
 
 ## Download
 
-Die aktuelle Version kann unter **Releases** heruntergeladen werden:
+Download the latest version from the [Releases](../../releases/latest) page:
 
-**[Zur neuesten Version](../../releases/latest)**
-
-Lade dort die Datei `LyricsGenerator-Setup.exe` herunter.
+`LyricsGenerator-Setup.exe`
 
 ## Installation
 
-1. `LyricsGenerator-Setup.exe` starten.
-2. Den Installationsschritten folgen.
-3. Optional eine Desktopverknüpfung anlegen lassen.
-4. Lyrics Generator über das Startmenü oder die Desktopverknüpfung öffnen.
+1. Download `LyricsGenerator-Setup.exe`.
+2. Start the installer.
+3. Follow the installation steps.
+4. Optionally create a desktop shortcut.
+5. Start Lyrics Generator from the Start Menu or desktop shortcut.
 
-Die Anwendung wird standardmäßig unter `C:\Program Files\LyricsGenerator`
-installiert.
+The application is installed under:
 
-## Voraussetzungen
+```text
+C:\Program Files\LyricsGenerator
+```
+
+## Requirements
 
 - Windows
-- Microsoft PowerPoint für den bevorzugten PowerPoint-zu-PDF-Export
-- Alternativ LibreOffice als Fallback für den PDF-Export
-- Microsoft Edge für die Live-Ausgabe auf einem zweiten Bildschirm
+- Microsoft PowerPoint for the preferred PowerPoint-to-PDF export
+- LibreOffice as a fallback for PDF export
+- Microsoft Edge for live output on a second screen
 
-Die Anwendung kann grundsätzlich auch ohne PowerPoint und LibreOffice gestartet
-werden. Je nach verwendeter Funktion stehen dann jedoch nicht alle Export- und
-Präsentationsfunktionen zur Verfügung.
+The application can start without PowerPoint or LibreOffice, but some export and
+presentation features may not be available.
 
-## Benutzerdaten und Einstellungen
+## User data and settings
 
-Persönliche Daten werden nicht im geschützten Installationsordner gespeichert,
-sondern pro Windows-Benutzer unter:
+Personal data is stored outside the protected installation directory, per Windows
+user, under:
 
 ```text
 %LOCALAPPDATA%\LyricsGenerator
 ```
 
-Dort liegen unter anderem:
+This directory can contain:
 
-- Einstellungen
-- DeepL-API-Key
-- persönliche PowerPoint-Vorlagen
-- erzeugte Präsentationen
-- importierte Dateien
-- die Präsentationsbibliothek
+- Settings
+- DeepL API key
+- Personal PowerPoint templates
+- Generated presentations
+- Imported files
+- The presentation library
 
-Eine Deinstallation entfernt diese persönlichen Daten nicht automatisch.
+Uninstalling the application does not automatically remove these personal files.
 
-## Datenschutz und Zugangsdaten
+## Privacy and credentials
 
-Ein eventuell benötigter DeepL-API-Key wird lokal auf dem eigenen Computer
-gespeichert und nicht mit diesem Repository veröffentlicht.
+Any DeepL API key is stored locally on the user's computer and is not published in
+this repository.
 
 ## Support
 
-Bei Fragen, Fehlern oder Verbesserungsvorschlägen nutze bitte die im Programm
-angegebene Kontaktmöglichkeit beziehungsweise die Issues des Source-Repositories.
+For questions, bug reports or suggestions, use the contact option shown in the
+application or open an issue in the source repository.
 
-## Lizenz und Verantwortung
+## License and responsibility
 
-Lyrics Generator wird privat und kostenfrei zur Verfügung gestellt. Es besteht
-kein Anspruch auf Verfügbarkeit, Support, Updates oder Fehlerbehebung.
+Lyrics Generator is provided privately and free of charge. There is no entitlement to
+availability, support, updates or bug fixes.
 
-Für die mit dem Programm verarbeiteten oder erstellten Inhalte, insbesondere
-Liedtexte, Übersetzungen sowie CCLI- und Urheberrechtsangaben, ist ausschließlich
-die jeweilige Nutzerin beziehungsweise der jeweilige Nutzer verantwortlich.
+The respective user is solely responsible for content processed or created with the
+application, especially song lyrics, translations and CCLI/copyright information.
