@@ -44,9 +44,10 @@ If SAC blocks the installer, open:
 
 and set Smart App Control to **Off** before running the installer again.
 
-Important: Depending on how SAC was enabled on the device, turning it off may not
-be reversible through a normal switch. Re-enabling it may require **Reset this PC**
-or a **Windows reinstallation**. Only disable SAC if you understand and accept this
+Important: After installing all available Windows updates, Smart App Control may be
+available for reactivation without reinstalling Windows. This depends on the device
+and the current Windows version. Check the Smart App Control settings after the
+updates have been installed. Only disable SAC if you understand and accept this
 security trade-off.
 
 ## User data and settings
