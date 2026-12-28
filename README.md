@@ -1,26 +1,28 @@
-# Lyrics Generator – Windows Installer
+# Vespera – Windows Installer
 
-This installer installs **Lyrics Generator** on Windows. End users do not need a
+**Lyrics, Translation & Live Display**
+
+This installer installs **Vespera** on Windows. End users do not need a
 Python installation.
 
 ## Download
 
 Download the latest version from the [Releases](../../releases/latest) page:
 
-`LyricsGenerator-Setup.exe`
+`Vespera-Setup.exe`
 
 ## Installation
 
-1. Download `LyricsGenerator-Setup.exe`.
+1. Download `Vespera-Setup.exe`.
 2. Start the installer.
 3. Follow the installation steps.
 4. Optionally create a desktop shortcut.
-5. Start Lyrics Generator from the Start Menu or desktop shortcut.
+5. Start Vespera from the Start Menu or desktop shortcut.
 
 The application is installed under:
 
 ```text
-C:\Program Files\LyricsGenerator
+C:\Program Files\Vespera
 ```
 
 ## Requirements
@@ -56,7 +58,7 @@ Personal data is stored outside the protected installation directory, per Window
 user, under:
 
 ```text
-%LOCALAPPDATA%\LyricsGenerator
+%LOCALAPPDATA%\Vespera
 ```
 
 This directory can contain:
@@ -82,7 +84,7 @@ application or open an issue in the source repository.
 
 ## License and responsibility
 
-Lyrics Generator is provided privately and free of charge. There is no entitlement to
+Vespera is provided privately and free of charge. There is no entitlement to
 availability, support, updates or bug fixes.
 
 The respective user is solely responsible for content processed or created with the
