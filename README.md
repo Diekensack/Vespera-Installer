@@ -33,6 +33,22 @@ C:\Program Files\LyricsGenerator
 The application can start without PowerPoint or LibreOffice, but some export and
 presentation features may not be available.
 
+## Smart App Control (SAC)
+
+Windows 11 Smart App Control may prevent the installer from running because this
+application is not currently signed with a trusted code-signing certificate.
+
+If SAC blocks the installer, open:
+
+**Windows Security → App & browser control → Smart App Control settings**
+
+and set Smart App Control to **Off** before running the installer again.
+
+Important: Depending on how SAC was enabled on the device, turning it off may not
+be reversible through a normal switch. Re-enabling it may require **Reset this PC**
+or a **Windows reinstallation**. Only disable SAC if you understand and accept this
+security trade-off.
+
 ## User data and settings
 
 Personal data is stored outside the protected installation directory, per Windows
